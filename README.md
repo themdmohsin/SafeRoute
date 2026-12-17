@@ -1,11 +1,27 @@
 # SafeRoute
 
-SafeRoute is a road-hazard reporting app for Bengaluru commuters. It has an analytics dashboard, a Claude-based AI assistant that answers from the stored reports, ML pothole detection, and an admin console.
+SafeRoute helps Bengaluru commuters report road hazards and explore reports from other riders. The dashboard brings those observations together, the assistant answers questions from stored reports, and the detection pipeline classifies road-sensor readings.
 
-- Full documentation: [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md)
-- ML pipeline: [docs/ml-hazard-pipeline.md](docs/ml-hazard-pipeline.md)
+## Run locally
 
-Quick start: `cd server && npm install && npm run dev`, then in the repo root `npm install && npm run dev`. See section 11 of the documentation for the environment variables.
+Configure the environment variables in section 11 of the [setup guide](docs/PROJECT_DOCUMENTATION.md). Start the API from the repository root in one terminal.
+
+```sh
+cd server
+npm install
+npm run dev
+```
+
+Open a second terminal in the repository root to start the web app.
+
+```sh
+npm install
+npm run dev
+```
+
+## Explore the detection pipeline
+
+Read how sensor windows become predictions in the [pipeline guide](docs/ml-hazard-pipeline.md), then inspect the [model evaluation](docs/ml-model-evaluation.md). To exercise the app, follow the [testing guide](docs/TESTING_GUIDE.md).
 
 ## Credits
 
